@@ -190,3 +190,7 @@ Version 1.2 is the finished portable release. Feedback and reproducible test res
 Copyright © 2026 Jon Bauer. All rights reserved.ShrimpBrime™ is an unregistered trademark of Jon Bauer.
 
 SB Pulse Drive, its original interface, documentation, and application-specific implementation are the intellectual property of Jon Bauer except where third-party components or platform technologies retain their respective ownership.
+
+## Support development
+
+If you find this tool useful, you can [make an optional donation via PayPal](https://paypal.me/ShrimpBrime) to support continued development across the ShrimpBrime app fleet.
