@@ -191,6 +191,11 @@ Copyright © 2026 Jon Bauer. All rights reserved.ShrimpBrime™ is an unregister
 
 SB Pulse Drive, its original interface, documentation, and application-specific implementation are the intellectual property of Jon Bauer except where third-party components or platform technologies retain their respective ownership.
 
+## Related tools
+
+- [SB SSD Temps](https://github.com/ShrimpBrime/SB-SSD-Temps-Releases) — SSD and NVMe temperatures, thermal history, and live read/write activity.
+- [SB TBW Tracker](https://github.com/ShrimpBrime/SB_TBW_Tracker) — Windows drive activity and session write tracking.
+
 ## Support development
 
 If you find this tool useful, you can [make an optional donation via PayPal](https://paypal.me/ShrimpBrime) to support continued development across the ShrimpBrime app fleet.
